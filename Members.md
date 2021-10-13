@@ -1,2 +1,0 @@
-* Kevin Ha
-* Kelsey
