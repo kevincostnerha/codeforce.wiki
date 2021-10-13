@@ -1,1 +1,5 @@
-Members current task
+Anders Kornkven
+Michael Blanco
+Shayan Parvizi
+Kelsey Linton
+Kevin Ha
