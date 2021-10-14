@@ -1,3 +1,5 @@
+10.14.21
+
 Anders Kornkven
 ----
 Accomplished:
@@ -52,12 +54,14 @@ Blockers:
 Kelsey Linton
 ----
 Accomplished:
-
+* Finished setting up trailhead
+* Completed exercise 2
+* Additional practice of Git
 ----
 
 ----
 To Do:
-
+* Practice JavaScript trailhead
 ----
 
 ----
