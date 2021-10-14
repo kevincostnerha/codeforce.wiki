@@ -41,10 +41,11 @@ Accomplished:
 ----
 To Do:
 * Will complete the badges on trailhead
+----
 
 ----
-----
 Blockers:
+* Still getting used to GitHub
 ----
 
 
