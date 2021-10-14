@@ -23,7 +23,7 @@ Blockers:
 Michael Blanco
 ----
 Accomplished:
-* Completed Exercise 0
+* Completed Exercise 1
 * Completed Exercise 2
 * Got the badge for Scrum and Kanban on trailhead
 ----
@@ -31,13 +31,14 @@ Accomplished:
 ----
 To Do:
 * Become more familiar with LWC
+* LWC badges
 * Study GitBash
 * Get a head start on Project 0
 ----
 
 ----
 Blockers:
-* Becoming more familiar with what we're learning in class
+* Becoming more familiar with LWC
 ----
 
 
