@@ -3,22 +3,6 @@
 Anders Kornkven
 ----
 Accomplished:
-
-----
-
-----
-To Do:
-
-----
-
-----
-Blockers:
-----
-
-
-Michael Blanco
-----
-Accomplished:
 * Completed Exercise 0
 * Started to plan a bit for Project 0
 * Refreshed previous material that are relevant to Project 0
@@ -33,6 +17,27 @@ To Do:
 ----
 Blockers:
 * Remembering the commands for Git
+----
+
+
+Michael Blanco
+----
+Accomplished:
+* Completed Exercise 0
+* Completed Exercise 2
+* Got the badge for Scrum and Kanban on trailhead
+----
+
+----
+To Do:
+* Become more familiar with LWC
+* Study GitBash
+* Get a head start on Project 0
+----
+
+----
+Blockers:
+* Becoming more familiar with what we're learning in class
 ----
 
 
@@ -76,15 +81,18 @@ Blockers:
 Kevin Ha
 ----
 Accomplished:
-
+* Began my LWC Badge on Trailhead
+* Finished Exercise 0 - became familiar with GitBash
+* Studied a bit of JavaScript
 ----
 
 ----
 To Do:
-
+* Get a better idea of what Project 0 is going to look like
 ----
 
 ----
 Blockers:
+* Don't have a solid idea of what Project 0
 ----
 
