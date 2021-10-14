@@ -33,16 +33,16 @@ Blockers:
 Shayan Parvizi
 ----
 Accomplished:
-
-----
 * Created template for Kanban Board
 * Set-up branch on team repository
 * Started several badges on trailhead
 ----
-To Do:
 
 ----
+To Do:
 * Will complete the badges on trailhead
+
+----
 ----
 Blockers:
 ----
