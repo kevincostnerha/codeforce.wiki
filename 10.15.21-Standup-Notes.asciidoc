@@ -3,7 +3,7 @@
 ----
 Accomplished:
 * KelseyL-finished project 0 wireframe, updated kelsey's kanban board with project 0 stories
-* 
+* ShayanP-Completed javascript module and Lightning Web OSS application trail badges
 * 
 ----
 
@@ -16,17 +16,4 @@ To Do:
 ----
 Blockers:
 * 
-----
-Accomplished:
-* ShayanP-Completed javascript module and Lightning Web OSS application trail badges
-----
-
-----
-To Do:
-* Begin Project0
-----
-
-----
-Blockers:
-*None
 ----
