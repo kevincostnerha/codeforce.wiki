@@ -10,10 +10,10 @@ Accomplished:
 ----
 To Do:
 * Work on Project 0
-* 
+* KelseyL- Create LWC for project 0
 ----
 
 ----
 Blockers:
-* 
+* KelseyL- Remember how to push code to github
 ----
