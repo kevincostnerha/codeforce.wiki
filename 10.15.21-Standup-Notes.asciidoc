@@ -2,18 +2,18 @@
 
 ----
 Accomplished:
-* Completed Exercise 0
-* Started to plan a bit for Project 0
-* Refreshed previous material that are relevant to Project 0
+* 
+* 
+* 
 ----
 
 ----
 To Do:
-* Get a fuller idea of Project 0
-* Begin coding out for Project 0
+* Work on Project 0
+* 
 ----
 
 ----
 Blockers:
-* Remembering the commands for Git
+* 
 ----
