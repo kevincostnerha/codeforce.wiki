@@ -17,3 +17,16 @@ To Do:
 Blockers:
 * 
 ----
+Accomplished:
+* ShayanP-Completed javascript module and Lightning Web OSS application trail badges
+----
+
+----
+To Do:
+* Begin Project0
+----
+
+----
+Blockers:
+*None
+----
