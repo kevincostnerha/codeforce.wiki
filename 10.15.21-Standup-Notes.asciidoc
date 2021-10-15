@@ -4,12 +4,12 @@
 Accomplished:
 * KelseyL-finished project 0 wireframe, updated kelsey's kanban board with project 0 stories
 * ShayanP-Completed javascript module and Lightning Web OSS application trail badges
-* 
+* KevinH-Completed 2 trailheads regarding Lighting Web OSS, updated Kevin's Kanban board for Project 0
 ----
 
 ----
 To Do:
-* Work on Project 0
+* KevinH - Complete Project 0
 * KelseyL- Create LWC for project 0
 ----
 
