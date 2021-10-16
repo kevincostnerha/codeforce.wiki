@@ -6,6 +6,7 @@ Accomplished:
 * ShayanP-Completed javascript module and Lightning Web OSS application trail badges
 * KevinH-Completed 2 trailheads regarding Lighting Web OSS, updated Kevin's Kanban board for Project 0
 * Michael-Completed setup of the LWC OSS in vscode.
+* Anders-Started trailhead LWC trail. Created / setup project 0. Reading more about LWC.
 ----
 
 ----
@@ -13,6 +14,7 @@ To Do:
 * KevinH - Complete Project 0
 * KelseyL- Create LWC for project 0
 * Michael - Trailhead for LWC OSS, Study Notes, Project 0, prepare for QC
+* Anders - Finish LWC trainhead. Begin working on project 0.
 ----
 
 ----
