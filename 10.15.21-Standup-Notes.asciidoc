@@ -5,15 +5,18 @@ Accomplished:
 * KelseyL-finished project 0 wireframe, updated kelsey's kanban board with project 0 stories
 * ShayanP-Completed javascript module and Lightning Web OSS application trail badges
 * KevinH-Completed 2 trailheads regarding Lighting Web OSS, updated Kevin's Kanban board for Project 0
+* Michael-Completed setup of the LWC OSS in vscode.
 ----
 
 ----
 To Do:
 * KevinH - Complete Project 0
 * KelseyL- Create LWC for project 0
+* Michael - Trailhead for LWC OSS, Study Notes, Project 0, prepare for QC
 ----
 
 ----
 Blockers:
 * KelseyL- Remember how to push code to github
+* Michael - Github commands
 ----
