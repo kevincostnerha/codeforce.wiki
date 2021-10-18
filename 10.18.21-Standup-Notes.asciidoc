@@ -23,6 +23,6 @@ To Do:
 ----
 Blockers:
 * KelseyL- unable to connect second component to main html page. unsure how to link lwc to main.html
-* Michael - 
+* Michael - Concepts regarding the DOM for project 0, gitbash commands
 * KevinH - lack of LWC OSS resources, when compared to other more popular frameworks like Flask or Django, hampered speed of development significantly
 ----
