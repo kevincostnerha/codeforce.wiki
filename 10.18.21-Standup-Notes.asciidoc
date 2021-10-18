@@ -16,7 +16,7 @@ To Do:
 2. Make images in Service clickable
 3. Make it so that the form in Contact is able to accept and submit userinput
 * KelseyL- get second component to render on proj 0, complete trailhead badges.
-* Michael - 
+* Michael - finish project 0, quizes, learn git bash commands
 * Anders - 1
 ----
 
