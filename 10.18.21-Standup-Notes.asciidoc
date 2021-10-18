@@ -3,7 +3,7 @@
 ----
 Accomplished:
 * KelseyL - Completed first lwc component for project 0, designed second component, made progress on multiple trailheads.
-* ShayanP -
+* ShayanP - Completed most requirements for project 0
 * KevinH - Made significant progress in Project 0 (Navigation Bar, About Me, Services, Contact)
 * Michael - made progress on project 0
 * Anders -1
@@ -25,4 +25,5 @@ Blockers:
 * KelseyL- unable to connect second component to main html page. unsure how to link lwc to main.html
 * Michael - Concepts regarding the DOM for project 0, gitbash commands
 * KevinH - lack of LWC OSS resources, when compared to other more popular frameworks like Flask or Django, hampered speed of development significantly
+* ShayanP - couldn't push code to githhub, trouble finding use case for conditional rendering, issues with styling page
 ----
