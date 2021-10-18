@@ -12,6 +12,9 @@ Accomplished:
 ----
 To Do:
 * KevinH - 
+1. Make NavBar interactive with other sections,
+2. Make images in Service clickable
+3. Make it so that the form in Contact is able to accept and submit userinput
 * KelseyL- 
 * Michael - 
 * Anders - 1
