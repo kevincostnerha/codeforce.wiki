@@ -5,7 +5,7 @@ Accomplished:
 * KelseyL - Completed first lwc component for project 0, designed second component, made progress on multiple trailheads.
 * ShayanP -
 * KevinH - Made significant progress in Project 0 (Navigation Bar, About Me, Services, Contact)
-* Michael -
+* Michael - made progress on project 0
 * Anders -1
 ----
 
