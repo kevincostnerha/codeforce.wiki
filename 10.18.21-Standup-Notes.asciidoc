@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - Completed most requirements for project 0
 * KevinH - Made significant progress in Project 0 (Navigation Bar, About Me, Services, Contact)
 * Michael - made progress on project 0
-* Anders -1
+* Anders - Created skeleton for project_0. Found the specific components to use for the project.
 ----
 
 ----
@@ -17,7 +17,7 @@ To Do:
 3. Make it so that the form in Contact is able to accept and submit userinput
 * KelseyL- get second component to render on proj 0, complete trailhead badges.
 * Michael - finish project 0, quizes, learn git bash commands
-* Anders - 1
+* Anders - Finish components and add styling.
 ----
 
 ----
@@ -26,4 +26,5 @@ Blockers:
 * Michael - Concepts regarding the DOM for project 0, gitbash commands
 * KevinH - lack of LWC OSS resources, when compared to other more popular frameworks like Flask or Django, hampered speed of development significantly
 * ShayanP - couldn't push code to githhub, trouble finding use case for conditional rendering, issues with styling page
+* Anders - Have difficulty finding resources to help solve issues creating new code concepts that I want to add to my project.
 ----
