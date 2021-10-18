@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL -
+* KelseyL - Completed first lwc component for project 0, designed second component, made progress on multiple trailheads.
 * ShayanP -
 * KevinH - Made significant progress in Project 0 (Navigation Bar, About Me, Services, Contact)
 * Michael -
@@ -15,14 +15,14 @@ To Do:
 1. Make NavBar interactive with other sections,
 2. Make images in Service clickable
 3. Make it so that the form in Contact is able to accept and submit userinput
-* KelseyL- 
+* KelseyL- get second component to render on proj 0, complete trailhead badges.
 * Michael - 
 * Anders - 1
 ----
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- unable to connect second component to main html page. unsure how to link lwc to main.html
 * Michael - 
 * KevinH - lack of LWC OSS resources, when compared to other more popular frameworks like Flask or Django, hampered speed of development significantly
 ----
