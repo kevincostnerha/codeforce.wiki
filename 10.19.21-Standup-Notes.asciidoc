@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - finished project 0 and pushed code to github
 * ShayanP - 
 * KevinH - verified my project 0 met the requirements and pushed it to my branch in the team repository.
            reviewed notes for qc
@@ -13,14 +13,14 @@ Accomplished:
 ----
 To Do:
 * KevinH - trailheads for this weeks material and quizlet for this week
-* KelseyL- 
+* KelseyL- finish trailheads and review other material
 * Michael - work on trailheads, expand project 0
 * Anders - 
 ----
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * Michael - not sure what to study specifically 
 * KevinH - 
 * ShayanP - 
