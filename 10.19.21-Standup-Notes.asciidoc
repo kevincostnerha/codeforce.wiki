@@ -3,7 +3,7 @@
 ----
 Accomplished:
 * KelseyL - 
-* ShayanP - 
+* ShayanP - finsihed project 0, reviewed notes
 * KevinH - verified my project 0 met the requirements and pushed it to my branch in the team repository.
            reviewed notes for qc
 * Michael - finished project 0
@@ -16,6 +16,7 @@ To Do:
 * KelseyL- 
 * Michael - work on trailheads, expand project 0
 * Anders - Trailhead and expanding Project_0.
+* ShayanP - go over material for this week.
 ----
 
 ----
@@ -23,6 +24,6 @@ Blockers:
 * KelseyL- 
 * Michael - 
 * KevinH - 
-* ShayanP - 
+* ShayanP - none
 * Anders - Did not have all the dependencies I needed for Project_0 and it wasted a long time.
 ----
