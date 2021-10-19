@@ -25,5 +25,5 @@ Blockers:
 * Michael - 
 * KevinH - 
 * ShayanP - none
-* Anders - Did not have all the dependencies I needed for Project_0 and it wasted a long time.
+* Anders - Did not have all the dependencies I needed for Project_0 and it wasted a lot of time.
 ----
