@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - 
 * Michael - 
 * KevinH - Completed all of the Platform App Builder Exercise up till 2-5
-* Anders - 
+* Anders - Completed trailhead exercises, and in class exercises
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - 
 * Michael - 
 * KevinH - obtain further information regarding Project 0 and get a head start on it
-* Anders - 
+* Anders - read more
 ----
 
 ----
