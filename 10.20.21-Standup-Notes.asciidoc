@@ -3,7 +3,7 @@
 ----
 Accomplished:
 * KelseyL - finished hw assignments, studied material from class
-* ShayanP - 
+* ShayanP - Completed assigned Salesforce exercises.
 * Michael - 
 * KevinH - Completed all of the Platform App Builder Exercise up till 2-5
 * Anders - Completed trailhead exercises, and in class exercises
@@ -12,7 +12,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- plan for next phase of project 0
-* ShayanP - 
+* ShayanP - Start associated exercises.
 * Michael - 
 * KevinH - obtain further information regarding Project 0 and get a head start on it
 * Anders - read more
@@ -21,7 +21,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- none
-* ShayanP - 
+* ShayanP - none
 * Michael - 
 * KevinH - Had to learn how to use page layout to change the order in which fields appeared on form
 * Anders - 
