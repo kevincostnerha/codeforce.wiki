@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - finished hw assignments, studied material from class
 * ShayanP - 
 * Michael - 
 * KevinH - Completed all of the Platform App Builder Exercise up till 2-5
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- plan for next phase of project 0
 * ShayanP - 
 * Michael - 
 * KevinH - obtain further information regarding Project 0 and get a head start on it
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * ShayanP - 
 * Michael - 
 * KevinH - Had to learn how to use page layout to change the order in which fields appeared on form
