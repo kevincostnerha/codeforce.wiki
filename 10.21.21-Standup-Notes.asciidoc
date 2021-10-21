@@ -4,7 +4,7 @@
 Accomplished:
 * KelseyL - Made ERD for project 0, looked over diy lessons from the day
 * ShayanP - 
-* Michael - 
+* Michael - added new features to my project 0, studied the material for project 0
 * KevinH - Completed all Exercise up to 4-3, created flash cards for terms
 * Anders - 
 ----
@@ -13,7 +13,7 @@ Accomplished:
 To Do:
 * KelseyL- Finish columns for ERD tables for proj 0
 * ShayanP - 
-* Michael - 
+* Michael - learn more about the requirements for project 0
 * KevinH - Start on ERD for Project 0
 * Anders - 
 ----
@@ -22,7 +22,7 @@ To Do:
 Blockers:
 * KelseyL- having trouble understanding when to use which relationship
 * ShayanP - 
-* Michael - 
+* Michael - Not sure where to start
 * KevinH - Need to review the specifics of external/indirect lookup relationship
 * Anders - 
 ----
