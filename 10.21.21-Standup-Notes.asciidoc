@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - Made ERD for project 0, looked over diy lessons from the day
 * ShayanP - 
 * Michael - 
 * KevinH - Completed all Exercise up to 4-3, created flash cards for terms
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- Finish columns for ERD tables for proj 0
 * ShayanP - 
 * Michael - 
 * KevinH - Start on ERD for Project 0
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- having trouble understanding when to use which relationship
 * ShayanP - 
 * Michael - 
 * KevinH - Need to review the specifics of external/indirect lookup relationship
