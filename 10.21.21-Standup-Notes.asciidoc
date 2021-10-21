@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - 
 * Michael - added new features to my project 0, studied the material for project 0
 * KevinH - Completed all Exercise up to 4-3, created flash cards for terms
-* Anders - 
+* Anders - Read material to help start the next part of Project_0.
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - 
 * Michael - learn more about the requirements for project 0
 * KevinH - Start on ERD for Project 0
-* Anders - 
+* Anders - Do the ERD for Project_0.
 ----
 
 ----
@@ -24,5 +24,5 @@ Blockers:
 * ShayanP - 
 * Michael - Not sure where to start
 * KevinH - Need to review the specifics of external/indirect lookup relationship
-* Anders - 
+* Anders - Finding good information that helps understand things better.
 ----
