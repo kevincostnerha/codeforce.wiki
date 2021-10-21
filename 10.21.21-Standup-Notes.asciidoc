@@ -5,7 +5,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - Completed all Exercise up to 4-3, created flash cards for terms
 * Anders - 
 ----
 
@@ -14,7 +14,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - Start on ERD for Project 0
 * Anders - 
 ----
 
@@ -23,6 +23,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - Need to review the specifics of external/indirect lookup relationship
 * Anders - 
 ----
