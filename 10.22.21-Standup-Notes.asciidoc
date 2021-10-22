@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - Finished 2 trailhead badges and worked on ERD for proj 0
 * ShayanP - 
 * Michael - 
 * KevinH - 
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- Finish ERD and other proj 0 requirements
 * ShayanP - 
 * Michael - 
 * KevinH - 
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- where should I do the proj 0 work? in my playground?
 * ShayanP - 
 * Michael - 
 * KevinH - 
