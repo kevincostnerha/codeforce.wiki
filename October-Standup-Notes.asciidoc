@@ -182,3 +182,34 @@ Blockers:
 * KevinH - Need to review the specifics of external/indirect lookup relationship
 * Anders - Finding good information that helps understand things better.
 ----
+
+== 10.22.21
+
+----
+Accomplished:
+* KelseyL - Finished 2 trailhead badges and worked on ERD for proj 0
+* ShayanP - Worked through data security module, started project 0 ERD
+* Michael - 2 badges trailhead working on ERD for project 0
+* KevinH - Got a head start on Project 0; 
+           Finished Project 0 ERD; 
+           Started Project 0 on trailhead playground
+* Anders - Worked on trailhead badge and started ERD.
+----
+
+----
+To Do:
+* KelseyL- Finish ERD and other proj 0 requirements
+* ShayanP - Finish ERD, start app for project 0
+* Michael - Finish last badge and ERD and all project0
+* KevinH - Complete trailhead playground
+* Anders - Finish trailhead badges related to Project_0 and finish ERD.
+----
+
+----
+Blockers:
+* KelseyL- where should I do the proj 0 work? in my playground?
+* ShayanP - understand object relationships and access levels
+* Michael - understanding the levels of data access
+* KevinH - Need to review the exercises again to understand how to properly implement it
+* Anders - Need to review material to understand some parts of it.
+----
