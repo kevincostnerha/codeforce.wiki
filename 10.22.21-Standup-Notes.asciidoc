@@ -4,7 +4,7 @@
 Accomplished:
 * KelseyL - Finished 2 trailhead badges and worked on ERD for proj 0
 * ShayanP - 
-* Michael - 
+* Michael - 2 badges trailhead working on ERD for project 0
 * KevinH - Got a head start on Project 0; 
            Finished Project 0 ERD; 
            Started Project 0 on trailhead playground
@@ -15,7 +15,7 @@ Accomplished:
 To Do:
 * KelseyL- Finish ERD and other proj 0 requirements
 * ShayanP - 
-* Michael - 
+* Michael - Finish last badge and ERD and all project0
 * KevinH - Complete trailhead playground
 * Anders - Finish trailhead badges related to Project_0 and finish ERD.
 ----
@@ -24,7 +24,7 @@ To Do:
 Blockers:
 * KelseyL- where should I do the proj 0 work? in my playground?
 * ShayanP - 
-* Michael - 
+* Michael - understanding the levels of data access
 * KevinH - Need to review the exercises again to understand how to properly implement it
 * Anders - Need to review material to understand some parts of it.
 ----
