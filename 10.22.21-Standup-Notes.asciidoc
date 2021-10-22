@@ -8,7 +8,7 @@ Accomplished:
 * KevinH - Got a head start on Project 0; 
            Finished Project 0 ERD; 
            Started Project 0 on trailhead playground
-* Anders - 
+* Anders - Worked on trailhead badge and started ERD.
 ----
 
 ----
@@ -17,7 +17,7 @@ To Do:
 * ShayanP - 
 * Michael - 
 * KevinH - Complete trailhead playground
-* Anders - 
+* Anders - Finish trailhead badges related to Project_0 and finish ERD.
 ----
 
 ----
@@ -26,5 +26,5 @@ Blockers:
 * ShayanP - 
 * Michael - 
 * KevinH - Need to review the exercises again to understand how to properly implement it
-* Anders - 
+* Anders - Need to review material to understand some parts of it.
 ----
