@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - 
 * Michael - 
 * KevinH - reviewed materials for one-on-one's and QC; made significant progress on Project 0
-* Anders - 
+* Anders - Finished ERD, started org, reviewed material from last week.
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - 
 * Michael - 
 * KevinH - complete project 0; (record type, dynamic form, film video)
-* Anders - 
+* Anders - Finish Project_0 and recording.
 ----
 
 ----
@@ -24,5 +24,5 @@ Blockers:
 * ShayanP - 
 * Michael - 
 * KevinH - reached out to instructor for clarifications on some concepts learned last week
-* Anders - 
+* Anders - Need to study a little bit each day to stay better caught up.
 ----
