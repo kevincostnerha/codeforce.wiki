@@ -5,7 +5,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - reviewed materials for one-on-one's and QC; made significant progress on Project 0
 * Anders - 
 ----
 
@@ -14,7 +14,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - complete project 0; (record type, dynamic form, film video)
 * Anders - 
 ----
 
@@ -23,6 +23,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - reached out to instructor for clarifications on some concepts learned last week
 * Anders - 
 ----
