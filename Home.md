@@ -1,4 +1,5 @@
-Welcome to the Codeforce wiki! (Est. 10/2021)
+Welcome to the Codeforce wiki!
+
 Members of Codeforce include:
 * Anders Kornkven
 * Michael Blanco
