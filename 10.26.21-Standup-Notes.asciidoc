@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - 
 * Michael - 
 * KevinH - reviewed materials for QC; completed Project 0
-* Anders - 
+* Anders - studied last week's material, finished project 0.
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - 
 * Michael - 
 * KevinH - begin studying for Admin certification
-* Anders - 
+* Anders - Study a little bit each day.
 ----
 
 ----
@@ -25,5 +25,5 @@ Blockers:
 * Michael - 
 * KevinH - loom would not record my screeen properly so I ended up having to use a 
            combination of loom and zoom screen record for project 0 video.
-* Anders - 
+* Anders - I could not figure out how to make the custom profiles I created work with the license options I had available.
 ----
