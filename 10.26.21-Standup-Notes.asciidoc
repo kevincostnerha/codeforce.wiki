@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - Finished project 0, studied for Qc
 * ShayanP - Reviewed for QC, finished project 0
 * Michael - Finished project0
 * KevinH - reviewed materials for QC; completed Project 0
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- Continue Studying 
 * ShayanP - Study this weeks material
 * Michael - Study
 * KevinH - begin studying for Admin certification
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- Struggled to make and understand record types
 * ShayanP - OBS almost ruined my laptop
 * Michael - Master Detail for junction object
 * KevinH - loom would not record my screeen properly so I ended up having to use a 
