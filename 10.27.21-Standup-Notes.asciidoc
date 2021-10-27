@@ -22,7 +22,7 @@ To Do:
 Blockers:
 * KelseyL- none
 * ShayanP - 
-* Michael - Need to learn more about
+* Michael - Need to learn more about ERD
 * KevinH - had to review what an "action" was in salesforce
 * Anders - none
 ----
