@@ -23,6 +23,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - unsure when to schedule first attempt at admin test
+* KevinH - had to review what an "action" was in salesforce
 * Anders - 
 ----
