@@ -4,7 +4,7 @@
 Accomplished:
 * KelseyL - Took notes on Day's topics and talked through ex. 9-6 with team. updated kanban board for phase 3
 * ShayanP - 
-* Michael - 
+* Michael - Got new badges 
 * KevinH - Reviewed notes on Business Logic & Data Quality and talked through Exercise 9-6 as a group.
 * Anders - Studied for QC.
 ----
@@ -13,7 +13,7 @@ Accomplished:
 To Do:
 * KelseyL- update kanban board for phase 3
 * ShayanP - 
-* Michael - 
+* Michael - Work on project 0
 * KevinH - Begin planning out how to implement the requirements for Project 0. Review notes from today's lecture.
 * Anders - Become more familiar with concepts for next part of Project 0. Trailhead badges.
 ----
@@ -22,7 +22,7 @@ To Do:
 Blockers:
 * KelseyL- none
 * ShayanP - 
-* Michael - 
+* Michael - Need to learn more about
 * KevinH - had to review what an "action" was in salesforce
 * Anders - none
 ----
