@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - 
 * Michael - 
 * KevinH - Reviewed notes on Business Logic & Data Quality and talked through Exercise 9-6 as a group.
-* Anders - 
+* Anders - Studied for QC.
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - 
 * Michael - 
 * KevinH - Begin planning out how to implement the requirements for Project 0. Review notes from today's lecture.
-* Anders - 
+* Anders - Become more familiar with concepts for next part of Project 0. Trailhead badges.
 ----
 
 ----
@@ -24,5 +24,5 @@ Blockers:
 * ShayanP - 
 * Michael - 
 * KevinH - had to review what an "action" was in salesforce
-* Anders - 
+* Anders - none
 ----
