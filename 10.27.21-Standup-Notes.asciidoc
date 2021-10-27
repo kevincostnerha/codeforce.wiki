@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - Took notes on Day's topics and talked through ex. 9-6 with team. updated kanban board for phase 3
 * ShayanP - 
 * Michael - 
 * KevinH - Reviewed notes on Business Logic & Data Quality and talked through Exercise 9-6 as a group.
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- update kanban board for phase 3
 * ShayanP - 
 * Michael - 
 * KevinH - Begin planning out how to implement the requirements for Project 0. Review notes from today's lecture.
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * ShayanP - 
 * Michael - 
 * KevinH - had to review what an "action" was in salesforce
