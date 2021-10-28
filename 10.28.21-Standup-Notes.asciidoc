@@ -5,7 +5,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - began reviewing for next week's 1:1, QC
 * Anders - 
 ----
 
@@ -14,7 +14,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - begin work on Project 0 Part II
 * Anders - 
 ----
 
@@ -23,6 +23,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - trying to think of ways to implement Workflow and Approval Processes into Project 0
 * Anders - 
 ----
