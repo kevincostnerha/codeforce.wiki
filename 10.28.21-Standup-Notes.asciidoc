@@ -4,7 +4,7 @@
 Accomplished:
 * KelseyL - wrote more detailed notes for studying
 * ShayanP - Worked on exercises from lesson 10, 11
-* Michael - 
+* Michael - Worked on new badges for process automation
 * KevinH - began reviewing for next week's 1:1, QC
 * Anders - Worked on some trailhead badges.
 ----
@@ -13,7 +13,7 @@ Accomplished:
 To Do:
 * KelseyL- update kanban board and work on trailhead badges
 * ShayanP - Begin project 0
-* Michael - 
+* Michael - Study takeawaks
 * KevinH - begin work on Project 0 Part II
 * Anders - Work on more trailhead badges.
 ----
@@ -22,7 +22,7 @@ To Do:
 Blockers:
 * KelseyL- not sure how to add workflow and processes to project 0
 * ShayanP - understanding lesson 12 material
-* Michael - 
+* Michael - Need to revisit phase 1 and 2 for project and improve them
 * KevinH - trying to think of ways to implement Workflow and Approval Processes into Project 0
 * Anders - 
 ----
