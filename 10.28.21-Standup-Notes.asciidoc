@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - wrote more detailed notes for studying
 * ShayanP - 
 * Michael - 
 * KevinH - began reviewing for next week's 1:1, QC
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- update kanban board and work on trailhead badges
 * ShayanP - 
 * Michael - 
 * KevinH - begin work on Project 0 Part II
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- not sure how to add workflow and processes to project 0
 * ShayanP - 
 * Michael - 
 * KevinH - trying to think of ways to implement Workflow and Approval Processes into Project 0
