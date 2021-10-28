@@ -328,5 +328,5 @@ Blockers:
 * ShayanP - understanding lesson 12 material
 * Michael - Need to revisit phase 1 and 2 for project and improve them
 * KevinH - trying to think of ways to implement Workflow and Approval Processes into Project 0
-* Anders - 
+* Anders - Not enough time in the day.
 ----
