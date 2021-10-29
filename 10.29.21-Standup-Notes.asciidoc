@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - Started planning for project 0
 * Michael - Finished more badges
 * KevinH - Implemented two examples of "Workflow" and "Process Builder" into my Project 0 
-* Anders - 
+* Anders - Studied some of the previous material.
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - Work on project 0.
 * Michael - Focus on related badges for project 0 and then use what I learn for project0
 * KevinH - Continue working on Project 0 and studying for 1:1
-* Anders - 
+* Anders - Re-read previous days' material, start next part of Project 0.
 ----
 
 ----
@@ -25,5 +25,5 @@ Blockers:
 * Michael - I don't understand this weeks material from class. I need to finish related badges and learn more about object relationships too.
 * KevinH - Unsure how I'll implement Approval Process into my Project
            Still need to review Order of Execution
-* Anders - 
+* Anders - Need to get a bit of help fixing some errors in my previous Projects.
 ----
