@@ -2,7 +2,7 @@
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - wrote more specific notes for studying, planned a process for project 0
 * ShayanP - Started planning for project 0
 * Michael - Finished more badges
 * KevinH - Implemented two examples of "Workflow" and "Process Builder" into my Project 0 
@@ -11,7 +11,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- work on project 0 and study for exam
 * ShayanP - Work on project 0.
 * Michael - Focus on related badges for project 0 and then use what I learn for project0
 * KevinH - Continue working on Project 0 and studying for 1:1
@@ -20,7 +20,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- I cant keep the different things straight and when to use what. Mixing up flows vs processes vs workflows
 * ShayanP - none
 * Michael - I don't understand this weeks material from class. I need to finish related badges and learn more about object relationships too.
 * KevinH - Unsure how I'll implement Approval Process into my Project
