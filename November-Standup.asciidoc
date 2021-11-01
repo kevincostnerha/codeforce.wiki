@@ -4,7 +4,7 @@
 Accomplished:
 * KelseyL - 
 * ShayanP - 
-* Michael - 
+* Michael - Learned more about automated processes and completed related badges.
 * KevinH - finished all of project 0 besides flow, studied for 1:1
 * Anders - 
 ----
@@ -13,7 +13,7 @@ Accomplished:
 To Do:
 * KelseyL- 
 * ShayanP - 
-* Michael - 
+* Michael - do project 0
 * KevinH - finish and record project 0, prepare for QC presentation
 * Anders - 
 ----
@@ -22,7 +22,7 @@ To Do:
 Blockers:
 * KelseyL- 
 * ShayanP - 
-* Michael - 
+* Michael - Still don't understand enough about automated processes, ERDs, and relationships between objects.
 * KevinH - none
 * Anders - 
 ----
