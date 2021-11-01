@@ -6,7 +6,7 @@ Accomplished:
 * ShayanP - Finished most  of project 0, completed some badges.
 * Michael - Learned more about automated processes and completed related badges.
 * KevinH - finished all of project 0 besides flow, studied for 1:1
-* Anders - 
+* Anders - Finished a bunch of badges, studied material for 1:1.
 ----
 
 ----
@@ -15,7 +15,7 @@ To Do:
 * ShayanP - finish project 0, prepare for presentation
 * Michael - do project 0
 * KevinH - finish and record project 0, prepare for QC presentation
-* Anders - 
+* Anders - Finish project 0.
 ----
 
 ----
@@ -24,5 +24,5 @@ Blockers:
 * ShayanP - getting approval process to work completely.
 * Michael - Still don't understand enough about automated processes, ERDs, and relationships between objects.
 * KevinH - none
-* Anders - 
+* Anders - none 
 ----
