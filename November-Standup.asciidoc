@@ -3,7 +3,7 @@
 ----
 Accomplished:
 * KelseyL - studied a lot for 1 on 1s and monday quizzes
-* ShayanP - 
+* ShayanP - Finished most  of project 0, completed some badges.
 * Michael - Learned more about automated processes and completed related badges.
 * KevinH - finished all of project 0 besides flow, studied for 1:1
 * Anders - 
@@ -12,7 +12,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- finish project 0, submit it, and update kanban board
-* ShayanP - 
+* ShayanP - finish project 0, prepare for presentation
 * Michael - do project 0
 * KevinH - finish and record project 0, prepare for QC presentation
 * Anders - 
@@ -21,7 +21,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- Hard to tell the difference between flows and workflows
-* ShayanP - 
+* ShayanP - getting approval process to work completely.
 * Michael - Still don't understand enough about automated processes, ERDs, and relationships between objects.
 * KevinH - none
 * Anders - 
