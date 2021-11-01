@@ -5,7 +5,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - finished all of project 0 besides flow, studied for 1:1
+* KevinH - 
 * Anders - 
 ----
 
@@ -14,7 +14,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - finish and record project 0, prepare for QC presentation
+* KevinH - 
 * Anders - 
 ----
 
@@ -23,6 +23,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - none
+* KevinH - 
 * Anders - 
 ----
