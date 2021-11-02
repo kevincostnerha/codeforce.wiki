@@ -32,7 +32,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - 
-* ShayanP - 
+* ShayanP - Finished Project 0
 * Michael - 
 * KevinH - Finished Project 0, started prepping for QC
 * Anders - 
@@ -41,7 +41,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- 
-* ShayanP - 
+* ShayanP - Prep for QC
 * Michael - 
 * KevinH - Finish outline for QC, Begin going through the study guide for the admin test
 * Anders - 
@@ -50,7 +50,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- 
-* ShayanP - 
+* ShayanP - none
 * Michael - 
 * KevinH - none
 * Anders - 
