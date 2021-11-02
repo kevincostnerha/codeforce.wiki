@@ -33,7 +33,7 @@ Blockers:
 Accomplished:
 * KelseyL - Completed project 0
 * ShayanP - Finished Project 0
-* Michael - 
+* Michael - Completed Project0 phase 3
 * KevinH - Finished Project 0, started prepping for QC
 * Anders - Finished Project 0
 ----
@@ -42,7 +42,7 @@ Accomplished:
 To Do:
 * KelseyL- Study for Admin exam, prepare for presentation
 * ShayanP - Prep for QC
-* Michael - 
+* Michael - Focus Force practice exams, prepare for presentation
 * KevinH - Finish outline for QC, Begin going through the study guide for the admin test
 * Anders - Prep for QC.
 ----
@@ -51,7 +51,7 @@ To Do:
 Blockers:
 * KelseyL- none
 * ShayanP - none
-* Michael - 
+* Michael - Slow reader and lack of time
 * KevinH - none
 * Anders - none
 ----
