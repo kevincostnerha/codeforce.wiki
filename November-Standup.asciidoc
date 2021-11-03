@@ -92,7 +92,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - worked on apex badges, studied for admin exam, made some flash card
 * Anders - 
 ----
 
@@ -101,7 +101,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - continue studying for admin exam & working on apex badges
 * Anders - 
 ----
 
@@ -110,6 +110,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - none
 * Anders - 
 ----
