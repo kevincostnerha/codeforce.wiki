@@ -72,7 +72,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - study for admin exam, review today's material
 * Anders - 
 ----
 
@@ -81,6 +81,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - none
 * Anders - 
 ----
