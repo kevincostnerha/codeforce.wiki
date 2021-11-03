@@ -84,3 +84,32 @@ Blockers:
 * KevinH - none
 * Anders - 
 ----
+
+== 11.04.21
+
+----
+Accomplished:
+* KelseyL - 
+* ShayanP - 
+* Michael - 
+* KevinH - 
+* Anders - 
+----
+
+----
+To Do:
+* KelseyL- 
+* ShayanP - 
+* Michael - 
+* KevinH - 
+* Anders - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* ShayanP - 
+* Michael - 
+* KevinH - 
+* Anders - 
+----
