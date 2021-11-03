@@ -60,7 +60,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - prepared for presentation and practiced
 * ShayanP - Prepared for presentation
 * Michael - 
 * KevinH - completed QC outline and practiced going through presentation
@@ -69,7 +69,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- study for admin exam
 * ShayanP - stude material on sales and service cloud
 * Michael - 
 * KevinH - study for admin exam, review today's material
@@ -78,7 +78,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * ShayanP - none
 * Michael - 
 * KevinH - none
