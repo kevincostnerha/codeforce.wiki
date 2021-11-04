@@ -89,7 +89,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - Finished 2 trailhead badges and studied for admin exam.
 * ShayanP - Researched Experience cloud and apex badges
 * Michael - Finished presentation, started badges and admin practice tests.
 * KevinH - worked on apex badges, studied for admin exam, made some flash card
@@ -98,7 +98,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- complete trailheads and study for exam
 * ShayanP - Study for admin exam
 * Michael - Finish badges and practice tests
 * KevinH - continue studying for admin exam & working on apex badges
@@ -107,7 +107,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * ShayanP - none
 * Michael - 
 * KevinH - none
