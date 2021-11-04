@@ -91,7 +91,7 @@ Blockers:
 Accomplished:
 * KelseyL - 
 * ShayanP - 
-* Michael - 
+* Michael - Finished presentation, started badges and admin practice tests.
 * KevinH - worked on apex badges, studied for admin exam, made some flash card
 * Anders - 
 ----
@@ -100,7 +100,7 @@ Accomplished:
 To Do:
 * KelseyL- 
 * ShayanP - 
-* Michael - 
+* Michael - Finish badges and practice tests
 * KevinH - continue studying for admin exam & working on apex badges
 * Anders - 
 ----
