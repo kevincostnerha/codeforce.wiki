@@ -122,7 +122,7 @@ Accomplished:
 * ShayanP - 
 * Michael - 
 * KevinH - made some flash cards, studied for admin exams
-* Anders - 
+* Anders - started apex trailhead
 ----
 
 ----
@@ -131,7 +131,7 @@ To Do:
 * ShayanP - 
 * Michael - 
 * KevinH - continue studying for admin exams and one on one
-* Anders - 
+* Anders - study for admin exams and start next project.
 ----
 
 ----
@@ -140,5 +140,5 @@ Blockers:
 * ShayanP - 
 * Michael - 
 * KevinH - none
-* Anders - 
+* Anders - none
 ----
