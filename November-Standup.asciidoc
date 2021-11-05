@@ -118,7 +118,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - Studied for admin exams, worked on Exercises
 * ShayanP - 
 * Michael - 
 * KevinH - made some flash cards, studied for admin exams
@@ -127,7 +127,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- continue studying for admin exams 
 * ShayanP - 
 * Michael - 
 * KevinH - continue studying for admin exams and one on one
@@ -136,7 +136,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- little confusion on the cloud content
 * ShayanP - 
 * Michael - 
 * KevinH - none
