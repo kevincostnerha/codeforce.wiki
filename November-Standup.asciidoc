@@ -119,7 +119,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - Studied for admin exams, worked on Exercises
-* ShayanP - 
+* ShayanP - Studied Admin notes, watched exam prep video
 * Michael - Sales Cloud and Service Cloud Badges
 * KevinH - made some flash cards, studied for admin exams
 * Anders - started apex trailhead
@@ -128,7 +128,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- continue studying for admin exams 
-* ShayanP - 
+* ShayanP - study for admin exam
 * Michael - Do the Apex badges. Learn about experience cloud and do study guide on focus force and then take practice exams
 * KevinH - continue studying for admin exams and one on one
 * Anders - study for admin exams and start next project.
@@ -137,7 +137,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- little confusion on the cloud content
-* ShayanP - 
+* ShayanP - none
 * Michael - Reading to slow.
 * KevinH - none
 * Anders - none
