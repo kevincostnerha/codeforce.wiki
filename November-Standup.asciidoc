@@ -121,7 +121,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - made some flash cards, studied for admin exams
 * Anders - 
 ----
 
@@ -130,7 +130,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - continue studying for admin exams and one on one
 * Anders - 
 ----
 
@@ -139,6 +139,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - none
 * Anders - 
 ----
