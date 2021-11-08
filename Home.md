@@ -8,8 +8,8 @@ Original Members of Codeforce include:
 * Kevin Ha
 
 
-As of 11/8/2021
-* Austin WArd
+As of 11/8/2021 Members include:
+* Austin Ward
 * Michael Blanco
 * Elvis Mack
 * Kelsey Linton
