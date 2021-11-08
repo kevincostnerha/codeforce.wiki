@@ -147,7 +147,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - prep for 1on1s and studied previous material
 * ShayanP - Prep for 1-on-1,studied for admin exam, completed 6 badges
 * Michael - 
 * KevinH - studied for 1:1/admin exam
@@ -156,7 +156,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- continue studying for admin exam
 * ShayanP - Study for admin exam
 * Michael - 
 * KevinH - review previous week material for qc + admin exam
@@ -165,7 +165,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * ShayanP - Apex triggers
 * Michael - 
 * KevinH - need to practice writing out queries esp child-to-parent/parent-to-child
