@@ -150,7 +150,7 @@ Accomplished:
 * KelseyL - 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - studied for 1:1/admin exam
 * Anders - 
 ----
 
@@ -159,7 +159,7 @@ To Do:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - review previous week material for qc + admin exam
 * Anders - 
 ----
 
@@ -168,6 +168,6 @@ Blockers:
 * KelseyL- 
 * ShayanP - 
 * Michael - 
-* KevinH - 
+* KevinH - need to practice writing out queries esp child-to-parent/parent-to-child
 * Anders - 
 ----
