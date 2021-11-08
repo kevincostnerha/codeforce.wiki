@@ -149,7 +149,7 @@ Blockers:
 Accomplished:
 * KelseyL - prep for 1on1s and studied previous material
 * ShayanP - 
-* Michael - 
+* Michael - badges and studied
 * KevinH - studied for 1:1/admin exam
 * Anders - 
 ----
@@ -158,7 +158,7 @@ Accomplished:
 To Do:
 * KelseyL- continue studying for admin exam
 * Austin - 
-* Michael - 
+* Michael - More badges and study guide for forcecode
 * KevinH - review previous week material for qc + admin exam
 * Elvis - 
 ----
