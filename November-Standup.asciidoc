@@ -148,7 +148,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - prep for 1on1s and studied previous material
-* Austin  - 
+* Austin  - Studied for the One-On-Ones.
 * Michael - badges and studied
 * KevinH - studied for 1:1/admin exam
 * Elvis - 
@@ -157,7 +157,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- continue studying for admin exam
-* Austin - 
+* Austin - Continue Studying, try out concepts in dev console. 
 * Michael - More badges and study guide for forcecode
 * KevinH - review previous week material for qc + admin exam
 * Elvis - 
@@ -166,7 +166,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- none
-* Austin - 
+* Austin - Nothing to report. 
 * Michael - 
 * KevinH - need to practice writing out queries esp child-to-parent/parent-to-child
 * Elvis - 
