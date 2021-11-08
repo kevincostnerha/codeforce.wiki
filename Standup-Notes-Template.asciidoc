@@ -3,26 +3,26 @@
 ----
 Accomplished:
 * KelseyL - 
-* ShayanP - 
+* Austin - 
 * Michael - 
 * KevinH - 
-* Anders - 
+* Elvis - 
 ----
 
 ----
 To Do:
 * KelseyL- 
-* ShayanP - 
+* Austin - 
 * Michael - 
 * KevinH - 
-* Anders - 
+* Elvis - 
 ----
 
 ----
 Blockers:
 * KelseyL- 
-* ShayanP - 
+* Austin - 
 * Michael - 
 * KevinH - 
-* Anders - 
+* Elvis - 
 ----
