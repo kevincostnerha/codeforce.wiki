@@ -151,7 +151,7 @@ Accomplished:
 * Austin  - Studied for the One-On-Ones.
 * Michael - badges and studied
 * KevinH - studied for 1:1/admin exam
-* Elvis - 
+* Elvis - trailhead badges to get ready for admin exam
 ----
 
 ----
@@ -160,7 +160,7 @@ To Do:
 * Austin - Continue Studying, try out concepts in dev console. 
 * Michael - More badges and study guide for forcecode
 * KevinH - review previous week material for qc + admin exam
-* Elvis - 
+* Elvis -  finish some extra trailhead badges and take a second practice exam
 ----
 
 ----
@@ -169,5 +169,5 @@ Blockers:
 * Austin - Nothing to report. 
 * Michael - 
 * KevinH - need to practice writing out queries esp child-to-parent/parent-to-child
-* Elvis - 
+* Elvis - still not confident with sales cloud and service cloud
 ----
