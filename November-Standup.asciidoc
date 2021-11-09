@@ -171,3 +171,32 @@ Blockers:
 * KevinH - need to practice writing out queries esp child-to-parent/parent-to-child
 * Elvis - still not confident with sales cloud and service cloud
 ----
+
+== 11.09.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - studied for QC
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - complete hw
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - need to get comfortable with apex, apex trigger, and soql
+* Elvis - 
+----
