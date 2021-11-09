@@ -178,7 +178,7 @@ Blockers:
 Accomplished:
 * KelseyL - finished practice exams and studied for QC
 * Austin - 
-* Michael - 
+* Michael - badges regarding Apex, DML, SOQL
 * KevinH - studied for QC
 * Elvis - 
 ----
@@ -187,7 +187,7 @@ Accomplished:
 To Do:
 * KelseyL- complete exercise
 * Austin - 
-* Michael - 
+* Michael - Finish recommended badges, complete exercise, begin project 1
 * KevinH - complete hw
 * Elvis - 
 ----
@@ -196,7 +196,7 @@ To Do:
 Blockers:
 * KelseyL- Unsure about writing triggers
 * Austin - 
-* Michael - 
+* Michael - reading slow, was sick over the weekend
 * KevinH - need to get comfortable with apex, apex trigger, and soql
 * Elvis - 
 ----
