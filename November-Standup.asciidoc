@@ -176,7 +176,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - finished practice exams and studied for QC
 * Austin - 
 * Michael - 
 * KevinH - studied for QC
@@ -185,7 +185,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- complete exercise
 * Austin - 
 * Michael - 
 * KevinH - complete hw
@@ -194,7 +194,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- Unsure about writing triggers
 * Austin - 
 * Michael - 
 * KevinH - need to get comfortable with apex, apex trigger, and soql
