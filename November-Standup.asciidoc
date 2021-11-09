@@ -180,7 +180,7 @@ Accomplished:
 * Austin - Finished studying + One on Ones
 * Michael - badges regarding Apex, DML, SOQL
 * KevinH - studied for QC
-* Elvis - 
+* Elvis - Studies for Admin Exam
 ----
 
 ----
@@ -189,7 +189,7 @@ To Do:
 * Austin - Continue Studying
 * Michael - Finish recommended badges, complete exercise, begin project 1
 * KevinH - complete hw
-* Elvis - 
+* Elvis - Finish badges and take practice exam
 ----
 
 ----
@@ -198,5 +198,5 @@ Blockers:
 * Austin - Current coding challenge.
 * Michael - reading slow, was sick over the weekend
 * KevinH - need to get comfortable with apex, apex trigger, and soql
-* Elvis - 
+* Elvis - Getting better talking during 1o1 and QC and also Apex Triggers and SOQL.
 ----
