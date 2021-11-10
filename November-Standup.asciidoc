@@ -200,3 +200,32 @@ Blockers:
 * KevinH - need to get comfortable with apex, apex trigger, and soql
 * Elvis - Getting better talking during 1o1 and QC and also Apex Triggers and SOQL.
 ----
+
+== 11.10.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - turned in coding challenge, reviewed notes
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - continue studying for admin exam
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - need to improve my performance on practice exams
+* Elvis - 
+----
