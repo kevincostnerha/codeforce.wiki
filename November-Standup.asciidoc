@@ -209,7 +209,7 @@ Accomplished:
 * Austin - 
 * Michael - Excercise for yesterday
 * KevinH - turned in coding challenge, reviewed notes
-* Elvis - 
+* Elvis - Took Practice Exam 2
 ----
 
 ----
@@ -218,7 +218,7 @@ To Do:
 * Austin - 
 * Michael - Badges related to triggers and sfdx, project 1, study for admin test
 * KevinH - continue studying for admin exam
-* Elvis - 
+* Elvis - Study the focus on focus
 ----
 
 ----
@@ -227,5 +227,5 @@ Blockers:
 * Austin - 
 * Michael - 
 * KevinH - need to improve my performance on practice exams
-* Elvis - 
+* Elvis - Go back over workflow automation and support apps
 ----
