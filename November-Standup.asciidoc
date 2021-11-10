@@ -206,7 +206,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - finished what i could for exercise
-* Austin - 
+* Austin - Completed Exercise
 * Michael - Excercise for yesterday
 * KevinH - turned in coding challenge, reviewed notes
 * Elvis - Took Practice Exam 2
@@ -215,7 +215,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- study for admin exam, try to understand triggers and apex syntax better
-* Austin - 
+* Austin - Continue Studying. 
 * Michael - Badges related to triggers and sfdx, project 1, study for admin test
 * KevinH - continue studying for admin exam
 * Elvis - Study the focus on focus
@@ -224,7 +224,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- little confused on Apex syntax
-* Austin - 
+* Austin - Nothing to report. 
 * Michael - 
 * KevinH - need to improve my performance on practice exams
 * Elvis - Go back over workflow automation and support apps
