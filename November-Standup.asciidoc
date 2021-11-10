@@ -207,7 +207,7 @@ Blockers:
 Accomplished:
 * KelseyL - 
 * Austin - 
-* Michael - 
+* Michael - Excercise for yesterday
 * KevinH - turned in coding challenge, reviewed notes
 * Elvis - 
 ----
@@ -216,7 +216,7 @@ Accomplished:
 To Do:
 * KelseyL- 
 * Austin - 
-* Michael - 
+* Michael - Badges related to triggers and sfdx, project 1, study for admin test
 * KevinH - continue studying for admin exam
 * Elvis - 
 ----
