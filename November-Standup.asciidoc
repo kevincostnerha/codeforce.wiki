@@ -234,7 +234,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - studied for admin exam
 * Austin - 
 * Michael - 
 * KevinH - studied for admin exam
@@ -243,7 +243,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- keep studying and take another practice test
 * Austin - 
 * Michael - 
 * KevinH - continue studying for admin exam
@@ -252,7 +252,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- none
 * Austin - 
 * Michael - 
 * KevinH - not sure how to start project 1
