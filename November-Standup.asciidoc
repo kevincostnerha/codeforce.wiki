@@ -236,7 +236,7 @@ Blockers:
 Accomplished:
 * KelseyL - studied for admin exam
 * Austin - 
-* Michael - 
+* Michael - Completed a badge
 * KevinH - studied for admin exam
 * Elvis - 
 ----
@@ -245,7 +245,7 @@ Accomplished:
 To Do:
 * KelseyL- keep studying and take another practice test
 * Austin - 
-* Michael - 
+* Michael - Study for admin exam
 * KevinH - continue studying for admin exam
 * Elvis - 
 ----
