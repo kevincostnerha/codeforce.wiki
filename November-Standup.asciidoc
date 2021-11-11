@@ -238,7 +238,7 @@ Accomplished:
 * Austin - 
 * Michael - Completed a badge
 * KevinH - studied for admin exam
-* Elvis - 
+* Elvis - Worked on Project 1 and getting basics done
 ----
 
 ----
@@ -247,7 +247,7 @@ To Do:
 * Austin - 
 * Michael - Study for admin exam
 * KevinH - continue studying for admin exam
-* Elvis - 
+* Elvis - Keep working on project 1 so I don't get hit by both Project / Exam
 ----
 
 ----
@@ -256,5 +256,5 @@ Blockers:
 * Austin - 
 * Michael - 
 * KevinH - not sure how to start project 1
-* Elvis - 
+* Elvis -  not sure how to really proceed with Project 1
 ----
