@@ -229,3 +229,32 @@ Blockers:
 * KevinH - need to improve my performance on practice exams
 * Elvis - Go back over workflow automation and support apps
 ----
+
+== 11.11.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - studied for admin exam
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - continue studying for admin exam
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - not sure how to start project 1
+* Elvis - 
+----
