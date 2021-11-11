@@ -235,7 +235,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - studied for admin exam
-* Austin - 
+* Austin - Continued studies on upcoming exam. 
 * Michael - Completed a badge
 * KevinH - studied for admin exam
 * Elvis - Worked on Project 1 and getting basics done
@@ -244,7 +244,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- keep studying and take another practice test
-* Austin - 
+* Austin - Work on project.
 * Michael - Study for admin exam
 * KevinH - continue studying for admin exam
 * Elvis - Keep working on project 1 so I don't get hit by both Project / Exam
@@ -253,7 +253,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- none
-* Austin - 
+* Austin - None.
 * Michael - 
 * KevinH - not sure how to start project 1
 * Elvis -  not sure how to really proceed with Project 1
