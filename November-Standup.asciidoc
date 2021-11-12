@@ -267,7 +267,7 @@ Accomplished:
 * Austin - Studied for the Admin Exam. 
 * Michael - Studied for exam
 * KevinH - studied for admin exam, took section practice test on FoF
-* Elvis - 
+* Elvis - Worked out the basics of Project 1
 ----
 
 ----
@@ -276,7 +276,7 @@ To Do:
 * Austin - Brainstorm project solutions. 
 * Michael - Study take aways
 * KevinH - study for admin exam, begin project 0
-* Elvis - 
+* Elvis - Study more admin exam, continue working on Project 1
 ----
 
 ----
@@ -285,5 +285,5 @@ Blockers:
 * Austin - Project 1 difficulties. 
 * Michael - QC and Quizes
 * KevinH - feeling a little overwhelmed
-* Elvis - 
+* Elvis - Project 1...just Project 1
 ----
