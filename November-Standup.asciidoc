@@ -263,7 +263,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - studied for admin exam
 * Austin - Studied for the Admin Exam. 
 * Michael - Studied for exam
 * KevinH - studied for admin exam, took section practice test on FoF
@@ -272,7 +272,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- Keep studying for admin exam and look over this week's notes for 1 on 1
 * Austin - Brainstorm project solutions. 
 * Michael - Study take aways
 * KevinH - study for admin exam, begin project 0
@@ -281,7 +281,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- terrified of the admin exam
 * Austin - Project 1 difficulties. 
 * Michael - QC and Quizes
 * KevinH - feeling a little overwhelmed
