@@ -258,3 +258,32 @@ Blockers:
 * KevinH - not sure how to start project 1
 * Elvis -  not sure how to really proceed with Project 1
 ----
+
+== 11.12.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - studied for admin exam, took section practice test on FoF
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - study for admin exam, begin project 0
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - feeling a little overwhelmed
+* Elvis - 
+----
