@@ -292,7 +292,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - made a study guide for admin exam based on FOF content
 * Austin - 
 * Michael - 
 * KevinH - studied for QC and admin exam
@@ -301,7 +301,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- take another practice exam and reschedule exam if score isn't passing
 * Austin - 
 * Michael - 
 * KevinH - continue studying for QC and admin exam + get started on project
@@ -310,7 +310,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- not sure how to start project 1
 * Austin - 
 * Michael - 
 * KevinH - don't understand why some answers on practice exams are the correct choice
