@@ -296,7 +296,7 @@ Accomplished:
 * Austin - 
 * Michael - Studied last weeks material for QC and Quz
 * KevinH - studied for QC and admin exam
-* Elvis - 
+* Elvis - Studied for Admin exam and working on Project 1
 ----
 
 ----
@@ -305,7 +305,7 @@ To Do:
 * Austin - 
 * Michael - Trail head and study for admin exam
 * KevinH - continue studying for QC and admin exam + get started on project
-* Elvis - 
+* Elvis - Study Exam and do more work on P1
 ----
 
 ----
@@ -314,5 +314,5 @@ Blockers:
 * Austin - 
 * Michael - Time
 * KevinH - don't understand why some answers on practice exams are the correct choice
-* Elvis - 
+* Elvis - Apex Testing
 ----
