@@ -287,3 +287,32 @@ Blockers:
 * KevinH - feeling a little overwhelmed
 * Elvis - Project 1...just Project 1
 ----
+
+== 11.15.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - studied for QC and admin exam
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - continue studying for QC and admin exam + get started on project
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - don't understand why some answers on practice exams are the correct choice
+* Elvis - 
+----
