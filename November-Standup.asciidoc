@@ -321,7 +321,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - took practice exam again and studied for exam
 * Austin - 
 * Michael - 
 * KevinH - studied for qc, began planning out project 1
@@ -330,7 +330,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- keep studying, start project 1
 * Austin - 
 * Michael - 
 * KevinH - study for admin exam, begin work on project 1
@@ -339,7 +339,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- not sure about last week's content
 * Austin - 
 * Michael - 
 * KevinH - none
