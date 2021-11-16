@@ -316,3 +316,32 @@ Blockers:
 * KevinH - don't understand why some answers on practice exams are the correct choice
 * Elvis - Apex Testing
 ----
+
+== 11.16.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - studied for qc, began planning out project 1
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - study for admin exam, begin work on project 1
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - none
+* Elvis - 
+----
