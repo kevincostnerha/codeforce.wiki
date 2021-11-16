@@ -325,7 +325,7 @@ Accomplished:
 * Austin - 
 * Michael - 
 * KevinH - studied for qc, began planning out project 1
-* Elvis - 
+* Elvis - Survived QC and study for admin exam
 ----
 
 ----
@@ -334,7 +334,7 @@ To Do:
 * Austin - 
 * Michael - 
 * KevinH - study for admin exam, begin work on project 1
-* Elvis - 
+* Elvis - Study for admin and add a few more LWCs for Project 1
 ----
 
 ----
