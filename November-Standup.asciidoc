@@ -293,7 +293,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - made a study guide for admin exam based on FOF content
-* Austin - 
+* Austin - Studied for exam. 
 * Michael - Studied last weeks material for QC and Quz
 * KevinH - studied for QC and admin exam
 * Elvis - Studied for Admin exam and working on Project 1
@@ -302,7 +302,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- take another practice exam and reschedule exam if score isn't passing
-* Austin - 
+* Austin - Study for exam. 
 * Michael - Trail head and study for admin exam
 * KevinH - continue studying for QC and admin exam + get started on project
 * Elvis - Study Exam and do more work on P1
@@ -311,7 +311,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- not sure how to start project 1
-* Austin - 
+* Austin - Currently battling illness. 
 * Michael - Time
 * KevinH - don't understand why some answers on practice exams are the correct choice
 * Elvis - Apex Testing
@@ -322,7 +322,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - took practice exam again and studied for exam
-* Austin - 
+* Austin - Major milestones in private studying. 
 * Michael - working on project 1
 * KevinH - studied for qc, began planning out project 1
 * Elvis - Survived QC and study for admin exam
@@ -331,7 +331,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- keep studying, start project 1
-* Austin - 
+* Austin - Keep working on project. 
 * Michael - finish project 1
 * KevinH - study for admin exam, begin work on project 1
 * Elvis - Study for admin and add a few more LWCs for Project 1
@@ -340,7 +340,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- not sure about last week's content
-* Austin - 
+* Austin - Still pretty sick, slowing me down. 
 * Michael - 
 * KevinH - none
 * Elvis - 
