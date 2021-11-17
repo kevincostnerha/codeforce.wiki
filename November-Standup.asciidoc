@@ -350,7 +350,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - studied for admin exam today
 * Austin - Got less sick. Began catching up as need be. 
 * Michael - 
 * KevinH - Finished part 1 of coding exercise, study for admin
@@ -359,7 +359,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- pass my exam today
 * Austin - Catch up. 
 * Michael - 
 * KevinH - study for admin exam, start project 1
@@ -368,7 +368,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- need to work on project 1 and exercise after exam
 * Austin - A little behind due to illness. 
 * Michael - 
 * KevinH - need to get this admin exam out of the way
