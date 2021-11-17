@@ -323,7 +323,7 @@ Blockers:
 Accomplished:
 * KelseyL - took practice exam again and studied for exam
 * Austin - 
-* Michael - 
+* Michael - working on project 1
 * KevinH - studied for qc, began planning out project 1
 * Elvis - Survived QC and study for admin exam
 ----
@@ -332,7 +332,7 @@ Accomplished:
 To Do:
 * KelseyL- keep studying, start project 1
 * Austin - 
-* Michael - 
+* Michael - finish project 1
 * KevinH - study for admin exam, begin work on project 1
 * Elvis - Study for admin and add a few more LWCs for Project 1
 ----
@@ -352,7 +352,7 @@ Blockers:
 Accomplished:
 * KelseyL - studied for admin exam today
 * Austin - Got less sick. Began catching up as need be. 
-* Michael - 
+* Michael - working on project 1
 * KevinH - Finished part 1 of coding exercise, study for admin
 * Elvis - STudying for Exam
 ----
@@ -361,7 +361,7 @@ Accomplished:
 To Do:
 * KelseyL- pass my exam today
 * Austin - Catch up. 
-* Michael - 
+* Michael - finish project 1
 * KevinH - study for admin exam, start project 1
 * Elvis - More STudy for Exam
 ----
