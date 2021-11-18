@@ -379,7 +379,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - took first admin exam attempt
 * Austin - Finished several practice exams. 
 * Michael - Started project 1
 * KevinH - studied for admin exam
@@ -388,7 +388,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- work on project 1
 * Austin - Continue studying. 
 * Michael - Try to finish project 1
 * KevinH - take the admin exam and make significant progress on project 1
@@ -397,7 +397,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- need to get my js syntax straight
 * Austin - Need to get more work on project done. 
 * Michael - time
 * KevinH - time
