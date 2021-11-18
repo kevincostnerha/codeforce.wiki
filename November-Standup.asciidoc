@@ -374,3 +374,32 @@ Blockers:
 * KevinH - need to get this admin exam out of the way
 * Elvis - Project 1 is due in 3 days
 ----
+
+== 11.18.21
+
+----
+Accomplished:
+* KelseyL - 
+* Austin - 
+* Michael - 
+* KevinH - studied for admin exam
+* Elvis - 
+----
+
+----
+To Do:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - take the admin exam and make significant progress on project 1
+* Elvis - 
+----
+
+----
+Blockers:
+* KelseyL- 
+* Austin - 
+* Michael - 
+* KevinH - time
+* Elvis - 
+----
