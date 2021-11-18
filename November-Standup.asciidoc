@@ -383,7 +383,7 @@ Accomplished:
 * Austin - Finished several practice exams. 
 * Michael - Started project 1
 * KevinH - studied for admin exam
-* Elvis - 
+* Elvis - studied for admin exam
 ----
 
 ----
@@ -392,7 +392,7 @@ To Do:
 * Austin - Continue studying. 
 * Michael - Try to finish project 1
 * KevinH - take the admin exam and make significant progress on project 1
-* Elvis - 
+* Elvis - The Admin Exam
 ----
 
 ----
@@ -401,5 +401,5 @@ Blockers:
 * Austin - Need to get more work on project done. 
 * Michael - time
 * KevinH - time
-* Elvis - 
+* Elvis - The Admin Exam
 ----
