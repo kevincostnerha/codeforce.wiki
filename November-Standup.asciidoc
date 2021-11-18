@@ -380,7 +380,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - 
-* Austin - 
+* Austin - Finished several practice exams. 
 * Michael - 
 * KevinH - studied for admin exam
 * Elvis - 
@@ -389,7 +389,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- 
-* Austin - 
+* Austin - Continue studying. 
 * Michael - 
 * KevinH - take the admin exam and make significant progress on project 1
 * Elvis - 
@@ -398,7 +398,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- 
-* Austin - 
+* Austin - Need to get more work on project done. 
 * Michael - 
 * KevinH - time
 * Elvis - 
