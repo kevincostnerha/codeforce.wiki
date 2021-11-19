@@ -412,7 +412,7 @@ Accomplished:
 * Austin - 
 * Michael - 
 * KevinH - work on project 1
-* Elvis - 
+* Elvis - Disappointment at the Exam :( but I got some real work done on Project 1
 ----
 
 ----
@@ -421,7 +421,7 @@ To Do:
 * Austin - 
 * Michael - 
 * KevinH - work on project 1 and study for 1:1
-* Elvis - 
+* Elvis - Finish Project 1 and study hard for 1:1
 ----
 
 ----
@@ -430,5 +430,5 @@ Blockers:
 * Austin - 
 * Michael - 
 * KevinH - apex trigger not working as expected
-* Elvis - 
+* Elvis - Apex Trigger understanding
 ----
