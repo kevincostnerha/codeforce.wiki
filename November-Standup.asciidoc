@@ -408,7 +408,7 @@ Blockers:
 
 ----
 Accomplished:
-* KelseyL - 
+* KelseyL - finished a majority of project 1 requirements
 * Austin - 
 * Michael - 
 * KevinH - work on project 1
@@ -417,7 +417,7 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
+* KelseyL- finish project 1 requirements, reach for stretch goals
 * Austin - 
 * Michael - 
 * KevinH - work on project 1 and study for 1:1
@@ -426,7 +426,7 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
+* KelseyL- apex trigger throwing odd error
 * Austin - 
 * Michael - 
 * KevinH - apex trigger not working as expected
