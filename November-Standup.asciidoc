@@ -438,7 +438,7 @@ Blockers:
 ----
 Accomplished:
 * KelseyL - 
-* Austin - 
+* Austin - Worked on Project Presentation. 
 * Michael - 
 * KevinH - studied for one on one
 * Elvis - Studying for one on one
@@ -447,7 +447,7 @@ Accomplished:
 ----
 To Do:
 * KelseyL- 
-* Austin - 
+* Austin - Continue studying and presentation. 
 * Michael - 
 * KevinH - begin studying for pd1
 * Elvis - Begin studying for PDI
@@ -456,7 +456,7 @@ To Do:
 ----
 Blockers:
 * KelseyL- 
-* Austin - 
+* Austin - Difficulties with the presentation. 
 * Michael - 
 * KevinH - unsure how to deploy meta data
 * Elvis - project 1
