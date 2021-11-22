@@ -441,7 +441,7 @@ Accomplished:
 * Austin - 
 * Michael - 
 * KevinH - studied for one on one
-* Elvis - 
+* Elvis - Studying for one on one
 ----
 
 ----
@@ -450,7 +450,7 @@ To Do:
 * Austin - 
 * Michael - 
 * KevinH - begin studying for pd1
-* Elvis - 
+* Elvis - Begin studying for PDI
 ----
 
 ----
@@ -459,5 +459,5 @@ Blockers:
 * Austin - 
 * Michael - 
 * KevinH - unsure how to deploy meta data
-* Elvis - 
+* Elvis - project 1
 ----
