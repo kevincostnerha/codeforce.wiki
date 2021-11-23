@@ -3,12 +3,12 @@
 content
 ----
 
-== What didn't work?
+== What Didn't Work?
 ----
 content
 ----
 
-== What changes need to be made?
+== What Are Ways To Improve?
 ----
 content
 ----
