@@ -8,11 +8,10 @@
 - All of us developed a better understanding of SLDS.
 
 == What Didn't Work?
-----
-content
-----
+- We feel better about when to use Apex Triggers, but the implementation process is still a challenge. Sometimes we'll write a trigger that'll deploy fine, but won't operate the way it's supposed too.
+
+- We struggled with Package Based Development.
+
+- Troubleshooting different errors.
 
 == What Are Ways To Improve?
-----
-content
-----
