@@ -15,3 +15,6 @@
 - Troubleshooting different errors.
 
 == What Are Ways To Improve?
+- We should have planned out our project ahead of time. We had a lot of classes, triggers, variables, methods, etc. that had inappropriate names because we didn't know what their inevitable use case would be.
+
+- Be better at time management.
