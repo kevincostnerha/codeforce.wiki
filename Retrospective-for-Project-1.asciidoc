@@ -1,6 +1,12 @@
 == What Worked?
 ----
-content
+- Getting together after hours to collaborate and help each other out on small to big problems helped accelerate our understanding of the topic and improved our problem solving skills.
+
+- Our understanding of Service Cloud and Sales Cloud made it so that implementing it was pretty straight forward. We believe it also helped that since we were all studying for the admin exam, the related material was still very fresh in our heads.
+
+- After the project, we now have a better understanding of why people would want to make their own lightning web components (customization specific to that website).
+
+- All of us developed a better understanding of SLDS.
 ----
 
 == What Didn't Work?
