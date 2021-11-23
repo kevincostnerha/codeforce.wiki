@@ -19,3 +19,8 @@ As of 11/19/2021 Members include:
 * Elvis Mack
 * Kelsey Linton
 * Kevin Ha
+
+As of 11/23/2021 Members include:
+* Austin Ward
+* Elvis Mack
+* Kevin Ha
