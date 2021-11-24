@@ -466,21 +466,21 @@ Blockers:
 
 ----
 Accomplished:
-* Austin - 
+* Austin - Worked on notes to prepare for 1on1.
 * KevinH - worked on trailhead badges
 * Elvis - did some 1v1 studying
 ----
 
 ----
 To Do:
-* Austin - 
+* Austin - Plan on working out projects with team. 
 * KevinH - talk to group about upcoming two projects and study for one-on-one/qc
 * Elvis - talk about plans for presentations and look at project 2
 ----
 
 ----
 Blockers:
-* Austin - 
+* Austin - Nothing at this time. 
 * KevinH - none
 * Elvis - 
 ----
