@@ -484,3 +484,26 @@ Blockers:
 * KevinH - none
 * Elvis - 
 ----
+
+== 11.29.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - 
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - 
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - 
+* Elvis - 
+----
