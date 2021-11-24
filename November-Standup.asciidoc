@@ -461,3 +461,26 @@ Blockers:
 * KevinH - unsure how to deploy meta data
 * Elvis - project 1
 ----
+
+== 11.24.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - worked on trailhead badges
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - talk to group about upcoming two projects and study for one-on-one/qc
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none
+* Elvis - 
+----
