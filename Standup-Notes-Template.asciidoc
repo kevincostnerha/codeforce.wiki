@@ -2,7 +2,6 @@
 
 ----
 Accomplished:
-* KelseyL - 
 * Austin - 
 * KevinH - 
 * Elvis - 
@@ -10,7 +9,6 @@ Accomplished:
 
 ----
 To Do:
-* KelseyL- 
 * Austin - 
 * KevinH - 
 * Elvis - 
@@ -18,7 +16,6 @@ To Do:
 
 ----
 Blockers:
-* KelseyL- 
 * Austin - 
 * KevinH - 
 * Elvis - 
