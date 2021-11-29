@@ -507,3 +507,26 @@ Blockers:
 * KevinH - none
 * Elvis - break wasn't long enough
 ----
+
+== 11.30.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - 
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - 
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - 
+* Elvis - 
+----
