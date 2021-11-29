@@ -491,19 +491,19 @@ Blockers:
 Accomplished:
 * Austin - 
 * KevinH - created a power point for presentation
-* Elvis - 
+* Elvis - Study for qc and just chilling
 ----
 
 ----
 To Do:
 * Austin - 
 * KevinH - study for qc
-* Elvis - 
+* Elvis - Work on PowerPoint presentation
 ----
 
 ----
 Blockers:
 * Austin - 
 * KevinH - none
-* Elvis - 
+* Elvis - break wasn't long enough
 ----
