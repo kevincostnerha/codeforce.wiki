@@ -490,20 +490,20 @@ Blockers:
 ----
 Accomplished:
 * Austin - 
-* KevinH - 
+* KevinH - created a power point for presentation
 * Elvis - 
 ----
 
 ----
 To Do:
 * Austin - 
-* KevinH - 
+* KevinH - study for qc
 * Elvis - 
 ----
 
 ----
 Blockers:
 * Austin - 
-* KevinH - 
+* KevinH - none
 * Elvis - 
 ----
