@@ -513,20 +513,20 @@ Blockers:
 ----
 Accomplished:
 * Austin - 
-* KevinH - 
+* KevinH - studied for qc
 * Elvis - 
 ----
 
 ----
 To Do:
 * Austin - 
-* KevinH - 
+* KevinH - finish coding challenge
 * Elvis - 
 ----
 
 ----
 Blockers:
 * Austin - 
-* KevinH - 
+* KevinH - none
 * Elvis - 
 ----
