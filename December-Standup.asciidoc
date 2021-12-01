@@ -3,20 +3,20 @@
 ----
 Accomplished:
 * Austin - Worked on coding challenge. 
-* KevinH - 
+* KevinH - Worked on coding challenge.
 * Elvis - 
 ----
 
 ----
 To Do:
 * Austin - Complete coding challenge. 
-* KevinH - 
+* KevinH - Complete coding challenge. 
 * Elvis - 
 ----
 
 ----
 Blockers:
 * Austin - Difficulties with the coding challenge. 
-* KevinH - 
+* KevinH - Difficulties with the coding challenge. 
 * Elvis - 
 ----
