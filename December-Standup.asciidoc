@@ -4,19 +4,19 @@
 Accomplished:
 * Austin - Worked on coding challenge. 
 * KevinH - Worked on coding challenge.
-* Elvis - 
+* Elvis - Worked on presentation.
 ----
 
 ----
 To Do:
 * Austin - Complete coding challenge. 
 * KevinH - Complete coding challenge. 
-* Elvis - 
+* Elvis - Complete coding challenge.
 ----
 
 ----
 Blockers:
 * Austin - Difficulties with the coding challenge. 
 * KevinH - Difficulties with the coding challenge. 
-* Elvis - 
+* Elvis - Not Realizing the Difficulties with the coding challenge.
 ----
