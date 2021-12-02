@@ -20,3 +20,26 @@ Blockers:
 * KevinH - Difficulties with the coding challenge. 
 * Elvis - Not Realizing the Difficulties with the coding challenge.
 ----
+
+== 12.02.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - Completed coding challenge and fleshed out components for Project 2.
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - Go through presentation.
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - None.
+* Elvis - 
+----
