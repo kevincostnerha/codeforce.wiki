@@ -27,19 +27,19 @@ Blockers:
 Accomplished:
 * Austin - Coding Challenge
 * KevinH - Completed coding challenge and fleshed out components for Project 2.
-* Elvis - 
+* Elvis - Completed coding challenge and rehearsing for Presentation
 ----
 
 ----
 To Do:
 * Austin - Presentation Prep
 * KevinH - Go through presentation.
-* Elvis - 
+* Elvis - Presentation get ready
 ----
 
 ----
 Blockers:
 * Austin - Coding Challenge 
 * KevinH - None.
-* Elvis - 
+* Elvis - Project 2
 ----
