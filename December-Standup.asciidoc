@@ -50,19 +50,19 @@ Blockers:
 Accomplished:
 * Austin - Finished Presentation Prep.
 * KevinH - Prepared for presentation
-* Elvis - 
+* Elvis - Getting ready for presentation
 ----
 
 ----
 To Do:
 * Austin - Project 2 Work. 
 * KevinH - Work on project 2.
-* Elvis - 
+* Elvis - Work on Project 2
 ----
 
 ----
 Blockers:
 * Austin - LWC Components for Project 2.
 * KevinH - none.
-* Elvis - 
+* Elvis - cleaning up my speech for presentation
 ----
