@@ -43,3 +43,26 @@ Blockers:
 * KevinH - None.
 * Elvis - Project 2
 ----
+
+== 12.03.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - Prepared for presentation
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - Work on project 2.
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none.
+* Elvis - 
+----
