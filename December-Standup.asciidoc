@@ -66,3 +66,26 @@ Blockers:
 * KevinH - none.
 * Elvis - cleaning up my speech for presentation
 ----
+
+== 12.05.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - Study for 1:1, worked on project
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - Study for QC, work on project
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none.
+* Elvis - 
+----
