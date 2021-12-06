@@ -67,25 +67,25 @@ Blockers:
 * Elvis - cleaning up my speech for presentation
 ----
 
-== 12.05.21
+== 12.06.21
 
 ----
 Accomplished:
 * Austin - 
 * KevinH - Study for 1:1, worked on project
-* Elvis - 
+* Elvis - Study for 1:1, worked on project a bit
 ----
 
 ----
 To Do:
 * Austin - 
 * KevinH - Study for QC, work on project
-* Elvis - 
+* Elvis - Study for QC and work more on project
 ----
 
 ----
 Blockers:
 * Austin - 
 * KevinH - none.
-* Elvis - 
+* Elvis - my speech for QC/1v1
 ----
