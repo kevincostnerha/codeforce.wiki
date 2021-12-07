@@ -89,3 +89,26 @@ Blockers:
 * KevinH - none.
 * Elvis - my speech for QC/1v1
 ----
+
+== 12.07.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - study for 1:1/qc
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - work on aura component for project 1, begin studying for pd1
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - aura component idea
+* Elvis - 
+----
