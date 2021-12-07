@@ -96,19 +96,19 @@ Blockers:
 Accomplished:
 * Austin - 
 * KevinH - study for 1:1/qc
-* Elvis - 
+* Elvis - Worked more on my section on Project 2
 ----
 
 ----
 To Do:
 * Austin - 
 * KevinH - work on aura component for project 1, begin studying for pd1
-* Elvis - 
+* Elvis - begin working on aura component and start bending all of our sites together
 ----
 
 ----
 Blockers:
 * Austin - 
 * KevinH - aura component idea
-* Elvis - 
+* Elvis - none
 ----
