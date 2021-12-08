@@ -119,14 +119,14 @@ Blockers:
 Accomplished:
 * Austin - Project 2 work, mostly on Aura. 
 * KevinH - worked on aura component
-* Elvis - 
+* Elvis - worked on LWC and styling the site
 ----
 
 ----
 To Do:
 * Austin - LWC.
 * KevinH - make aura component display correctly in experience builder
-* Elvis - 
+* Elvis - make Apex Trigger
 ----
 
 ----
