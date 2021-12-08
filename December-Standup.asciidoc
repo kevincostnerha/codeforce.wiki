@@ -112,3 +112,26 @@ Blockers:
 * KevinH - aura component idea
 * Elvis - none
 ----
+
+== 12.07.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - worked on aura component
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - make aura component display correctly in experience builder
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - aura component
+* Elvis - 
+----
