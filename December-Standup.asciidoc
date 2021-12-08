@@ -117,21 +117,21 @@ Blockers:
 
 ----
 Accomplished:
-* Austin - 
+* Austin - Project 2 work, mostly on Aura. 
 * KevinH - worked on aura component
 * Elvis - 
 ----
 
 ----
 To Do:
-* Austin - 
+* Austin - LWC.
 * KevinH - make aura component display correctly in experience builder
 * Elvis - 
 ----
 
 ----
 Blockers:
-* Austin - 
+* Austin - Making the two components communicate. 
 * KevinH - aura component
 * Elvis - 
 ----
