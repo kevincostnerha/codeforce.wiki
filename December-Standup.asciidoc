@@ -135,3 +135,26 @@ Blockers:
 * KevinH - aura component
 * Elvis - 
 ----
+
+== 12.09.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - worked on project
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - work on package and group git
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none
+* Elvis - 
+----
