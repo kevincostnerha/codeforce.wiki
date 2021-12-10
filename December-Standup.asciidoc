@@ -142,21 +142,21 @@ Blockers:
 Accomplished:
 * Austin - 
 * KevinH - worked on project
-* Elvis - 
+* Elvis - worked on project and apex triggers in predicular
 ----
 
 ----
 To Do:
 * Austin - 
 * KevinH - work on package and group git
-* Elvis - 
+* Elvis - work on package development and styling
 ----
 
 ----
 Blockers:
 * Austin - 
 * KevinH - none
-* Elvis - 
+* Elvis - none
 ----
 
 == 12.10.21
@@ -165,19 +165,19 @@ Blockers:
 Accomplished:
 * Austin - 
 * KevinH - worked on project
-* Elvis - 
+* Elvis - finishing styling plan
 ----
 
 ----
 To Do:
 * Austin - 
 * KevinH - finish project
-* Elvis - 
+* Elvis - finish project
 ----
 
 ----
 Blockers:
 * Austin - 
 * KevinH - none
-* Elvis - 
+* Elvis - what to put in portifio
 ----
