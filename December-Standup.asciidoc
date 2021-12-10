@@ -158,3 +158,26 @@ Blockers:
 * KevinH - none
 * Elvis - 
 ----
+
+== 12.10.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - worked on project
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - finish project
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none
+* Elvis - 
+----
