@@ -201,5 +201,6 @@ To Do:
 ----
 Blockers:
 * Austin - 
-* KevinH - none* Elvis - 
+* KevinH - none
+* Elvis - 
 ----
