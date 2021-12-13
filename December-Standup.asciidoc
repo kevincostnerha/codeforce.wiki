@@ -181,3 +181,25 @@ Blockers:
 * KevinH - none
 * Elvis - what to put in portifio
 ----
+
+== 12.13.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - finished project, worked on portfolio, studied for 1:1
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - begin studying for pd1
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none* Elvis - 
+----
