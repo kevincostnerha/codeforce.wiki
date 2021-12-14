@@ -204,3 +204,26 @@ Blockers:
 * KevinH - none
 * Elvis - 
 ----
+
+== 12.14.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - project 2 presentation, practice exam for pd1
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - study for pd1 exam
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none.
+* Elvis - 
+----
