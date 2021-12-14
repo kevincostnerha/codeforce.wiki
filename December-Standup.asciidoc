@@ -211,19 +211,19 @@ Blockers:
 Accomplished:
 * Austin - QC Study
 * KevinH - project 2 presentation, practice exam for pd1
-* Elvis - 
+* Elvis - QC Studying
 ----
 
 ----
 To Do:
 * Austin - QC Study
 * KevinH - study for pd1 exam
-* Elvis - 
+* Elvis - Project 3
 ----
 
 ----
 Blockers:
 * Austin - Studying Challenges
 * KevinH - none.
-* Elvis - 
+* Elvis - PD1
 ----
