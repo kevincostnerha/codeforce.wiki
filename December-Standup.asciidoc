@@ -227,3 +227,26 @@ Blockers:
 * KevinH - none.
 * Elvis - PD1
 ----
+
+== 12.15.21
+
+----
+Accomplished:
+* Austin - 
+* KevinH - intervention w/ Randstad
+* Elvis - 
+----
+
+----
+To Do:
+* Austin - 
+* KevinH - work on project 3 and study for pd1 exam
+* Elvis - 
+----
+
+----
+Blockers:
+* Austin - 
+* KevinH - none.
+* Elvis - 
+----
